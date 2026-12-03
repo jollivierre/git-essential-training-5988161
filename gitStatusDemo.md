@@ -1,1 +1,1 @@
-added a new line, this is a change
+added a new line, this is a new change
