@@ -1,0 +1,1 @@
+to example tracking this file but not log files in .gitignore
